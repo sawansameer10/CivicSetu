@@ -1,0 +1,6 @@
+{
+  "name": "CivicSetu",
+  "description": "Connecting Citizens. Building Better Cities. A full-stack civic issue reporting, AI triage, interactive map, and municipal resolution portal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
