@@ -9,9 +9,9 @@ import {
   signAuthToken,
   validateAttachmentDataUrl,
   type AuthenticatedRequest,
-} from '../middleware/auth';
-import { db, getStorageMode, getStorageNote, sanitizeUser } from '../services/dataStore';
-import { analyzeComplaintWithAI } from '../services/geminiService';
+} from '../middleware/auth.ts';
+import { db, getStorageMode, getStorageNote, sanitizeUser } from '../services/dataStore.ts';
+import { analyzeComplaintWithAI } from '../services/geminiService.ts';
 import {
   computeAreaPerformanceIndex,
   computeResolutionHours,
@@ -19,7 +19,7 @@ import {
   isValidStatusTransition,
   parseReverseGeocodeAddress,
   type ReverseGeocodePayload,
-} from '../../src/utils/civicLogic';
+} from '../../src/utils/civicLogic.ts';
 import {
   COMPLAINT_PRIORITIES,
   COMPLAINT_STATUSES,
@@ -27,7 +27,7 @@ import {
   type ComplaintPriority,
   type ComplaintStatus,
   type IssueCategory,
-} from '../../src/types/civic';
+} from '../../src/types/civic.ts';
 
 const router = Router();
 

@@ -7,8 +7,8 @@ import type {
   FeedbackRecord,
   NotificationRecord,
   UserRole,
-} from '../../src/types/civic';
-import { classifyComplaintRuleBased } from '../../src/utils/civicLogic';
+} from '../../src/types/civic.ts';
+import { classifyComplaintRuleBased } from '../../src/utils/civicLogic.ts';
 
 export interface StoredUser {
   id: string;

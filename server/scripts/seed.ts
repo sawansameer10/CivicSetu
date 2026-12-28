@@ -1,6 +1,6 @@
 import dotenv from 'dotenv';
 import mongoose from 'mongoose';
-import { createInitialSeedData } from '../services/seedData';
+import { createInitialSeedData } from '../services/seedData.ts';
 import {
   ComplaintHistoryModel,
   ComplaintModel,
@@ -8,7 +8,7 @@ import {
   FeedbackModel,
   NotificationModel,
   UserModel,
-} from '../models/mongooseModels';
+} from '../models/mongooseModels.ts';
 
 dotenv.config();
 

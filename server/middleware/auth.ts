@@ -1,8 +1,8 @@
 import crypto from 'node:crypto';
 import type { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
-import { db } from '../services/dataStore';
-import type { UserRole } from '../../src/types/civic';
+import { db } from '../services/dataStore.ts';
+import type { UserRole } from '../../src/types/civic.ts';
 
 const RUNTIME_FALLBACK_SECRET = crypto.randomBytes(32).toString('hex');
 export const SESSION_COOKIE_NAME = 'civicsetu_session';

@@ -5,7 +5,7 @@ import type {
   ComplaintRecord,
   ComplaintStatus,
   IssueCategory,
-} from '../types/civic';
+} from '../types/civic.ts';
 
 export const CATEGORY_DEPARTMENT_MAP: Record<IssueCategory, string> = {
   'Road Damage / Potholes': 'Roads and Infrastructure',

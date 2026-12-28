@@ -2,14 +2,14 @@ import { GoogleGenAI } from '@google/genai';
 import {
   CATEGORY_DEPARTMENT_MAP,
   classifyComplaintRuleBased,
-} from '../../src/utils/civicLogic';
+} from '../../src/utils/civicLogic.ts';
 import type {
   AiClassification,
   ComplaintPriority,
   ComplaintRecord,
   IssueCategory,
-} from '../../src/types/civic';
-import { ISSUE_CATEGORIES } from '../../src/types/civic';
+} from '../../src/types/civic.ts';
+import { ISSUE_CATEGORIES } from '../../src/types/civic.ts';
 
 const aiClient = process.env.GEMINI_API_KEY
   ? new GoogleGenAI({

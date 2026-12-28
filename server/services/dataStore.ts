@@ -6,7 +6,7 @@ import {
   createInitialSeedData,
   type CivicStoreData,
   type StoredUser,
-} from './seedData';
+} from './seedData.ts';
 import {
   ComplaintHistoryModel,
   ComplaintModel,
@@ -15,7 +15,7 @@ import {
   FeedbackModel,
   NotificationModel,
   UserModel,
-} from '../models/mongooseModels';
+} from '../models/mongooseModels.ts';
 import type {
   ComplaintHistoryEntry,
   ComplaintRecord,
@@ -24,7 +24,7 @@ import type {
   FeedbackRecord,
   NotificationRecord,
   UserProfile,
-} from '../../src/types/civic';
+} from '../../src/types/civic.ts';
 
 const DATA_DIR = path.resolve(process.cwd(), 'server', 'data');
 const STORE_PATH = path.resolve(DATA_DIR, 'civicsetu-store.json');
